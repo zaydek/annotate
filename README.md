@@ -9,14 +9,10 @@ Frame anything on your screen, write a note, and your coding agent does what the
 ## Getting started
 
 - **You need:** Claude Code (`claude --version` prints its version), on a Mac or on Ubuntu (below).
-- **Install:** paste this into a terminal. It asks once before it installs, then offers to sign in, which you can skip.
-
-  ```
-  curl -fsSL https://annotate.fly.dev | sh
-  ```
+- **Install:** New installs are paused for now.
 
 - **First run:** in a Claude Code chat that was already open, type `/reload-plugins` once. No API key needed.
-- **Uninstall:** `curl -fsSL https://annotate.fly.dev/uninstall | sh`
+- **Uninstall:** `/annotate uninstall` in a Claude Code chat.
 
 | | macOS | Ubuntu |
 | --- | --- | --- |

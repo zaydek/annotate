@@ -5,8 +5,8 @@
 ## Install
 
 It needs Claude Code (claude --version), on a Mac with Apple silicon and macOS 15 or later, or on Ubuntu 26.04 or later with its standard GNOME desktop.
-The person pastes one line into a terminal, the same on both: curl -fsSL https://annotate.fly.dev | sh
-(On Ubuntu, Ctrl+Alt+T opens a terminal and Ctrl+Shift+V pastes.) It asks once before it installs, then offers to sign in, which can be skipped. In a Claude Code chat that was already open, the person types /reload-plugins once.
+New installs are paused for now. There is no install line to give the person.
+In a Claude Code chat that was already open, the person types /reload-plugins once.
 First run on a Mac: the app is Annotate in the Applications folder, so Spotlight finds it. When it opens without a permission it needs, a window walks through each one, Screen Recording and the Microphone, with a button to its page in System Settings > Privacy & Security.
 First run on Ubuntu: click Allow when Ubuntu asks to let Annotate take screenshots, click Add to add Annotate's keyboard shortcuts, and on the first recording pick the screen in Share Screen and click Share.
 Keys, Mac then Ubuntu: ⇧⌘F or Ctrl+Shift+F draws a frame and opens its note card; ⌘↩︎ or Ctrl+Enter sends it; ⇧⌘↩︎ or Ctrl+Shift+Enter records a video of the frame (again to stop); ⇧⌘E or Ctrl+Shift+E shows or hides the inbox; Esc closes the frame without sending.
@@ -60,8 +60,6 @@ What leaves the computer (PRIVACY.md has the details):
 Annotate checks for a newer version when a Claude Code session starts. /annotate update gets it now; it asks first, then says when to restart Claude Code.
 
 /annotate uninstall asks "Uninstall Annotate?" (Yes goes on) and then "Also delete your frames and settings?" (No keeps them). It quits Annotate, removes the app and the installer's hidden folder (its crash report records stay unless the person also deletes their data), deletes the data folder only on the second Yes, and removes annotate@zaydek from Claude Code. If Annotate is still open it removes nothing and says to quit Annotate from its menu first.
-
-Or paste this into a terminal: curl -fsSL https://annotate.fly.dev/uninstall | sh
 
 By hand: run claude plugin uninstall annotate@zaydek in a terminal; on a Mac, drag Annotate from Applications to the Trash; delete the data folder above to remove the frames and settings.
 
